@@ -1,5 +1,5 @@
 * npx hardhat compile 编译
-hardhat.config.js 配置文件
+* hardhat.config.js 配置文件
 ```javascript
 require("@nomicfoundation/hardhat-toolbox")
 require("dotenv").config()
